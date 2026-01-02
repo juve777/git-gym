@@ -1,0 +1,69 @@
+<svg width="320" height="200" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Degradado moderno -->
+  <defs>
+    <linearGradient id="modernGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F2027"/>
+      <stop offset="50%" stop-color="#203A43"/>
+      <stop offset="100%" stop-color="#2C5364"/>
+    </linearGradient>
+
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00F5A0"/>
+      <stop offset="100%" stop-color="#00D9F5"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Fondo -->
+  <rect width="320" height="200" rx="24" fill="url(#modernGrad)"/>
+
+  <!-- Marco sutil -->
+  <rect x="12" y="12" width="296" height="176" rx="20"
+        fill="none" stroke="#00F5A0" stroke-width="2" opacity="0.4"/>
+
+  <!-- G moderna -->
+  <path d="
+    M 90 50
+    A 40 40 0 1 0 90 150
+    L 130 150
+    L 130 115
+    L 100 115
+  "
+  fill="none"
+  stroke="url(#accent)"
+  stroke-width="12"
+  stroke-linecap="round"
+  stroke-linejoin="round"/>
+
+  <!-- Y moderna -->
+  <path d="
+    M 160 50
+    L 185 90
+    L 210 50
+    M 185 90
+    L 185 150
+  "
+  fill="none"
+  stroke="#FFFFFF"
+  stroke-width="12"
+  stroke-linecap="round"
+  stroke-linejoin="round"/>
+
+  <!-- M moderna -->
+  <path d="
+    M 235 150
+    L 235 50
+    L 260 95
+    L 285 50
+    L 285 150
+  "
+  fill="none"
+  stroke="#FFFFFF"
+  stroke-width="12"
+  stroke-linecap="round"
+  stroke-linejoin="round"/>
+
+  <!-- Línea inferior moderna -->
+  <rect x="100" y="165" width="120" height="4" rx="2" fill="url(#accent)"/>
+
+</svg>
